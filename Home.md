@@ -1,0 +1,4 @@
+Aplicação simples desenvolvida em VueJS 3, como projeto de conclusão do curso ministrado por Matheus Battisti, do Hora de Codar. Projeto simples mas que trás conceitos e técnicas muito interessantes para utilização do VueJS. A aplicação consiste num formulário onde o usuário poderá selecionar os itens que irão compor o seu hamburger. No admin, é possível verificar o pedidos realizado e alterar o status de preparo de cada um. A aplicação simula um API com o JSON-SERVER, que oferece todos os recursos de uma API persistindo diretamente num arquivo JSON. Para rodar a aplicação no VSCode execute os seguintes comandos em terminais de comandos distintos :
+
+npm run backend (API)
+npm run serve (Aplicação Principal)
